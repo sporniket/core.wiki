@@ -19,3 +19,7 @@ Prepare the release :
 Perform the release : 
 
     mvn release:perform -P deploy2central -DlocalCheckout=true
+
+Push after successfull release : 
+
+    git push --follow-tags
