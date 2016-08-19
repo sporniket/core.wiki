@@ -1,12 +1,6 @@
 # Welcome to the core wiki!
 
-## git cheat sheet
-
-Push after successfull release (for pushing tags created by the release:perform)
-
-    git push --follow-tags
-
-## maven cheat sheet
+## release cheat sheet
 
 Set next version (when the next version set during release:prepare is not valid anymore)
 
@@ -20,6 +14,6 @@ Perform the release :
 
     mvn release:perform -P deploy2central -DlocalCheckout=true
 
-Push after successfull release : 
+Push after successfull release, including tag : 
 
     git push --follow-tags
